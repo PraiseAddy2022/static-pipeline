@@ -1,7 +1,5 @@
 name: Deploy Static Files to s3 Bucket
 
-name: Deploy to AWS
-
 on:
   push:
     branches:
